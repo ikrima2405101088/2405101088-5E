@@ -1,0 +1,239 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* =================================
+STYLE DASAR
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3f5f7;
+    color: #263238;
+    padding-bottom: 50px;
+}
+
+/* =================================
+   HEADER UMUM
+================================= */
+
+.judul {
+    padding: 55px 20px;
+    text-align: center;
+    color: white;
+    border-bottom: 5px solid;
+}
+
+.judul h1 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.judul h2 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.judul p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+/* =================================
+   CONTAINER
+================================= */
+
+.container {
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.container h3 {
+    font-size: 21px;
+    margin-bottom: 22px;
+    font-weight: 700;
+}
+
+/* =================================
+   TABEL UMUM
+================================= */
+
+.table-wrapper {
+    overflow-x: auto;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.07);
+}
+
+.table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+.table th {
+    color: white;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.table th,
+.table td {
+    padding: 16px 14px;
+    border-bottom: 1px solid #e8e8e8;
+    font-size: 13px;
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+.table tr:hover {
+    transition: 0.2s;
+}
+
+/* =================================
+   1. TEMA KLINIK SEHAT
+   MINT GREEN & TEAL
+================================= */
+
+body:has(.judul.klinik) {
+    background: #eff8f5;
+}
+
+.judul.klinik {
+    background: linear-gradient(135deg, #064e3b, #0f9b78, #52c7a2);
+    border-color: #a7f3d0;
+}
+
+.judul.klinik h1 {
+    color: #d1fae5;
+}
+
+.judul.klinik + .container h3 {
+    color: #087f5b;
+}
+
+.judul.klinik + .container .table th {
+    background: #087f5b;
+}
+
+.judul.klinik + .container .table tr:nth-child(even) {
+    background: #f0faf5;
+}
+
+.judul.klinik + .container .table tr:hover {
+    background: #d6f5e8;
+}
+
+/* =================================
+2. TEMA PERPUSTAKAAN
+NAVY BLUE & CREAM
+================================= */
+
+body:has(.judul.perpustakaan) {
+    background: #f5f2e9;
+}
+
+.judul.perpustakaan {
+    background: linear-gradient(135deg, #101d35, #253e63, #42678b);
+    border-color: #d7b978;
+}
+
+.judul.perpustakaan h1 {
+    color: #f3dfae;
+}
+
+.judul.perpustakaan + .container h3 {
+    color: #263f63;
+}
+
+.judul.perpustakaan + .container .table th {
+    background: #263f63;
+}
+
+.judul.perpustakaan + .container .table tr:nth-child(even) {
+    background: #f8f5ec;
+}
+
+.judul.perpustakaan + .container .table tr:hover {
+    background: #e9e1cf;
+}
+
+/* =================================
+3. TEMA SERVICE MOTOR
+ORANGE & CHARCOAL
+================================= */
+
+body:has(.judul.service) {
+    background: #f1f1f1;
+}
+
+.judul.service {
+    background: linear-gradient(135deg, #171717, #292929, #a84412);
+    border-color: #ff8c32;
+}
+
+.judul.service h1 {
+    color: #ff9c48;
+}
+
+.judul.service + .container h3 {
+    color: #c45518;
+}
+
+.judul.service + .container .table th {
+    background: #292929;
+    border-bottom: 3px solid #f47721;
+}
+
+.judul.service + .container .table tr:nth-child(even) {
+    background: #fff5ec;
+}
+
+.judul.service + .container .table tr:hover {
+    background: #ffe1c7;
+}
+
+/* =================================
+   RESPONSIVE HP
+================================= */
+
+@media (max-width: 600px) {
+
+    .judul {
+        padding: 40px 15px;
+    }
+
+    .judul h1 {
+        font-size: 23px;
+    }
+
+    .judul h2 {
+        font-size: 14px;
+    }
+
+    .container {
+        margin-top: 25px;
+        padding: 0 12px;
+    }
+
+    .container h3 {
+        font-size: 18px;
+    }
+
+    .table th,
+    .table td {
+        padding: 13px 10px;
+        font-size: 12px;
+    }
+}

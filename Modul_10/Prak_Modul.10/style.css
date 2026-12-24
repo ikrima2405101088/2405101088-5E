@@ -1,0 +1,198 @@
+/* ===== PENGATURAN DASAR ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.5;
+}
+
+
+/* ===== JUDUL ===== */
+h1 {
+    margin-bottom: 6px;
+    font-size: 30px;
+    color: #0f172a;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 6px;
+    font-size: 20px;
+    color: #334155;
+}
+
+h3 {
+    margin-top: 24px;
+    margin-bottom: 12px;
+    font-size: 17px;
+    color: #0369a1;
+}
+
+
+/* ===== LINK ===== */
+a {
+    color: #0369a1;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* ===== TOMBOL TAMBAH DATA BARU ===== */
+a[href*="tambah"],
+a[href*="input"] {
+    display: inline-block;
+    margin: 18px 0 6px 0;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #ffffff;
+    background-color: #0284c7;
+    border-radius: 6px;
+}
+
+a[href*="tambah"]:hover,
+a[href*="input"]:hover {
+    text-decoration: none;
+    background-color: #0369a1;
+}
+
+
+/* ===== TABEL ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th {
+    padding: 12px 14px;
+    text-align: left;
+    font-size: 14px;
+    color: #ffffff;
+    background-color: #0369a1;
+    border: 1px solid #0369a1;
+}
+
+td {
+    padding: 11px 14px;
+    font-size: 14px;
+    border: 1px solid #e2e8f0;
+}
+
+tr:nth-child(even) td {
+    background-color: #f8fafc;
+}
+
+tr:hover td {
+    background-color: #e0f2fe;
+}
+
+
+/* ===== LINK EDIT DAN HAPUS DI KOLOM OPSI ===== */
+td a {
+    display: inline-block;
+    margin-right: 4px;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #64748b;
+    border-radius: 4px;
+}
+
+td a:hover {
+    text-decoration: none;
+    filter: brightness(1.15);
+}
+
+td a[href*="edit"] {
+    color: #422006;
+    background-color: #facc15;
+}
+
+td a[href*="hapus"],
+td a[href*="delete"] {
+    background-color: #ef4444;
+}
+
+
+/* ===== FORM (HALAMAN TAMBAH DAN EDIT) ===== */
+form {
+    padding: 22px;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+form table {
+    border: none;
+    border-radius: 0;
+}
+
+form table td {
+    border: none;
+    background-color: transparent;
+}
+
+form table tr:hover td {
+    background-color: transparent;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="tel"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #1e293b;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+input[type="tel"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #0284c7;
+    border-color: transparent;
+}
+
+input[type="submit"],
+button {
+    padding: 10px 26px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: inherit;
+    color: #ffffff;
+    background-color: #0284c7;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background-color: #0369a1;
+}

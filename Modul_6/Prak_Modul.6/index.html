@@ -1,0 +1,257 @@
+<html>
+  <head>
+    <title>Alert Box</title>
+  </head>
+  <body>
+    <script language="JavaScript">
+      window.alert("Ini merupakan pesan untuk anda");
+    </script>
+  </body>
+</html>
+<html>
+  <head>
+    <title>Skrip JavaScript</title>
+  </head>
+  <body>
+    Percobaan memakai JavaScript:<br />
+    <script language="JavaScript">
+      document.write("Selamat mencoba JavaScript <br>");
+      document.write("Semoga sukses!");
+    </script>
+  </body>
+</html>
+<html>
+  <head>
+    <title>Pemasukan Data</title>
+  </head>
+  <body>
+    <script language="JavaScript">
+      var nama = prompt("Siapa nama anda?", "Masukkan nama anda");
+      document.write("Hai " + nama);
+    </script>
+  </body>
+</html>
+
+
+/* Operasi dasar aritmatika */
+<html>
+  <head>
+    <title>Contoh Program</title>
+    <script language="JavaScript">
+      function pesan() {
+        alert("Memanggil JavaScript lewat body onload");
+      }
+    </script>
+  </head>
+  <body onload="pesan()">
+  </body>
+</html>
+<html>
+  <head>
+    <title>Contoh Program JavaScript</title>
+    <script language="JavaScript">
+      function test(val1, val2) {
+        document.write("<br>" + "perkalian : val1*val2" + "<br>");
+        document.write(val1 * val2);
+
+        document.write("<br>" + "pembagian : val1/val2" + "<br>");
+        document.write(val1 / val2);
+
+        document.write("<br>" + "penjumlahan : val1+val2" + "<br>");
+        document.write(val1 + val2);
+
+        document.write("<br>" + "pengurangan : val1-val2" + "<br>");
+        document.write(val1 - val2);
+
+        document.write("<br>" + "modulus : val1%val2" + "<br>");
+        document.write(val1 % val2);
+      }
+    </script>
+  </head>
+  <body>
+    <input
+      type="button"
+      name="button1"
+      value="aritmetic"
+      onclick="test(9, 4)"
+    />
+  </body>
+</html>
+
+/* Operasi relational, seleksi kondisi (if...else) */
+<html>
+  <head>
+    <title>Contoh Program JavaScript</title>
+    <script language="JavaScript">
+      function test() {
+        var val1 = window.prompt("Nilai I :");
+        var val2 = window.prompt("Nilai II :");
+
+        document.write("<br>" + "val1==val2" + "<br>");
+        document.write(val1 == val2);
+
+        document.write("<br>" + "val1!=val2" + "<br>");
+        document.write(val1 != val2);
+
+        document.write("<br>" + "val1&gt;val2" + "<br>");
+        document.write(val1 > val2);
+
+        document.write("<br>" + "val1&lt;val2" + "<br>");
+        document.write(val1 < val2);
+      }
+    </script>
+  </head>
+  <body>
+    <input
+      type="button"
+      name="button1"
+      value="relational"
+      onclick="test()"
+    />
+  </body>
+</html>
+<html>
+  <head>
+    <title>Contoh If-Else</title>
+  </head>
+  <body>
+    <script language="JavaScript">
+      var nilai = prompt("Nilai (0-100): ", 0);
+      var hasil = "";
+
+      if (nilai >= 60)
+        hasil = "Lulus";
+      else
+        hasil = "Tidak Lulus";
+
+      document.write("Hasil: " + hasil);
+    </script>
+  </body>
+</html>
+
+
+/*penggunaan operator switch untuk seleksi kondisi pemakaian looping
+<html>
+  <head>
+    <title>Contoh Program JavaScript</title>
+    <script language="JavaScript">
+      function test() {
+        val1 = window.prompt("Input Nilai (1-5): ");
+
+        switch (val1) {
+          case "1":
+            document.write("bilangan satu");
+            break;
+
+          case "2":
+            document.write("bilangan dua");
+            break;
+
+          case "3":
+            document.write("bilangan tiga");
+            break;
+
+          case "4":
+            document.write("bilangan empat");
+            break;
+
+          case "5":
+            document.write("bilangan lima");
+            break;
+
+          default:
+            document.write("bilangan lainnya");
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <input
+      type="button"
+      name="button1"
+      value="switch"
+      onclick="test()"
+    />
+  </body>
+</html>
+<html>
+  <head>
+    <title>Contoh Program JavaScript</title>
+  </head>
+  <body>
+    <script language="JavaScript">
+      for (x = 0; x <= 0; x++) {
+        document.write(x + "<br>");
+      }
+    </script>
+  </body>
+</html>
+  
+/*Form input dan output*/
+<html>
+  <head>
+    <title>Menentukan Bilangan Genap atau Ganjil</title>
+    <script language="JavaScript">
+      function test() {
+        var val1 = document.kirim.T1.value;
+
+        if (val1 % 2 == 0)
+          document.kirim.T2.value = "bilangan genap";
+        else
+          document.kirim.T2.value = "bilangan ganjil";
+      }
+    </script>
+  </head>
+  <body>
+    <form method="POST" name="kirim">
+      <p>
+        BIL <input type="text" name="T1" />
+        <input type="button" value="TEBAK" name="B1" onclick="test()" />
+        <input type="text" name="T2" />
+      </p>
+    </form>
+  </body>
+</html>
+<html>
+  <head>
+    <title>Objek Document</title>
+    <script language="JavaScript">
+      function ubahWarnaLB(warna) {
+        document.bgColor = warna;
+      }
+
+      function ubahWarnaLD(warna) {
+        document.fgColor = warna;
+      }
+    </script>
+  </head>
+  <body>
+    <h1>TES</h1>
+
+    <form>
+      <input
+        type="button"
+        value="Latar Belakang Hijau"
+        onclick="ubahWarnaLB('GREEN')"
+      />
+
+      <input
+        type="button"
+        value="Latar Belakang Putih"
+        onclick="ubahWarnaLB('WHITE')"
+      />
+
+      <input
+        type="button"
+        value="Teks Kuning"
+        onclick="ubahWarnaLD('YELLOW')"
+      />
+
+      <input
+        type="button"
+        value="Teks Biru"
+        onclick="ubahWarnaLD('BLUE')"
+      />
+    </form>
+  </body>
+</html>
